@@ -1,0 +1,8 @@
+ALTER TABLE questions
+  ADD COLUMN IF NOT EXISTS question_image VARCHAR(255) NULL AFTER question_text;
+
+ALTER TABLE options
+  ADD COLUMN IF NOT EXISTS option_image VARCHAR(255) NULL AFTER option_text;
+
+ALTER TABLE answers
+  ADD COLUMN IF NOT EXISTS awarded_marks DECIMAL(8,2) NOT NULL DEFAULT 0 AFTER is_correct;
