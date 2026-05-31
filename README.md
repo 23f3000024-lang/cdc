@@ -241,3 +241,4 @@ examportal/
 - Check `session.save_path` in `php.ini` is writable
 - Ensure cookies are enabled in the browser
 # cdc_portal
+# cdc
